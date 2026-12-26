@@ -212,16 +212,27 @@
           <p class="section-kicker">02 &middot; SELECTED WORK</p>
           <h2 class="section-title">Featured Projects</h2>
           <p class="section-lead">
-            Applied work spanning clinical NLP, document intelligence, computer vision, regression modelling, and semantic retrieval. Select any project to read the technical breakdown.
+            Clearly separated between professional R&amp;D projects built during company employment and independent personal projects published on GitHub. Select any card for its technical breakdown.
           </p>
         </div>
 
-        <div class="projects-featured" id="projects-featured"></div>
-
-        <div class="subsection-label reveal">
-          <span class="mono-label">ADDITIONAL PROJECTS</span>
+        <div class="project-group-header reveal">
+          <div>
+            <span class="mono-label">PROFESSIONAL EXPERIENCE</span>
+            <h3 class="project-group-title">Company R&amp;D Projects</h3>
+          </div>
+          <span class="project-group-meta">Datamate Infosolution</span>
         </div>
-        <div class="projects-grid" id="projects-secondary"></div>
+        <div class="projects-featured" id="projects-professional"></div>
+
+        <div class="project-group-header project-group-header--spaced reveal">
+          <div>
+            <span class="mono-label">INDEPENDENT WORK</span>
+            <h3 class="project-group-title">Personal &amp; GitHub Projects</h3>
+          </div>
+          <span class="project-group-meta">Built Independently</span>
+        </div>
+        <div class="projects-featured" id="projects-personal"></div>
       </div>
     </section>
 
@@ -372,6 +383,13 @@
             </button>
           </div>
         </div>
+
+        <div class="additional-creds-wrap reveal">
+          <div class="subsection-label">
+            <span class="mono-label">ADDITIONAL VERIFIED CERTIFICATES</span>
+          </div>
+          <div class="additional-creds-grid" id="additional-credentials"></div>
+        </div>
       </div>
     </section>
 
@@ -515,7 +533,10 @@
       </div>
 
       <div class="modal-body">
-        <p class="mono-label" id="modal-category"></p>
+        <div class="modal-meta-row">
+          <p class="mono-label" id="modal-category"></p>
+          <span class="project-scope-badge" id="modal-scope"></span>
+        </div>
         <h3 class="modal-title" id="modal-title"></h3>
 
         <div class="modal-sections">

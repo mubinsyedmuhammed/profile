@@ -19,9 +19,12 @@ const PORTFOLIO_CONFIG = {
   },
 
   projects: [
+    // ---- Professional / Company Experience Projects ----
     {
       id: "healthcare-discharge",
-      featured: true,
+      scope: "professional",
+      company: "Datamate Infosolution",
+      period: "Nov 2024 – Sep 2025",
       category: "NLP · Healthcare AI",
       title: "AI-Powered Healthcare Discharge Summary Generation",
       summary: "Automated pipeline converting unstructured clinical notes into structured discharge summaries using NLP and API-driven generation.",
@@ -30,15 +33,17 @@ const PORTFOLIO_CONFIG = {
       contribution: "Built the Python processing pipeline, prompt/text structuring logic, and API integration layer connecting clinical text inputs to generated discharge summaries.",
       technologies: ["Python", "NLP", "REST APIs", "OpenAI API", "FastAPI"],
       concepts: ["Text Preprocessing", "Information Structuring", "Attention Mechanisms", "Language Generation"],
-      metrics: "", // Add verified evaluation metrics here when available (e.g., ROUGE, review time)
+      metrics: "", // Add verified evaluation metrics here when available
       image: "assets/images/project-healthcare.svg",
       imageAlt: "Pipeline diagram showing unstructured clinical notes processed through an NLP attention matrix into a structured discharge summary",
-      githubUrl: "", // Add repository URL when public
-      demoUrl: ""    // Add live demo URL if deployed
+      githubUrl: "", // Private/internal company work unless a public repo exists
+      demoUrl: ""
     },
     {
       id: "resume-parsing",
-      featured: true,
+      scope: "professional",
+      company: "Datamate Infosolution",
+      period: "Nov 2024 – Sep 2025",
       category: "OCR · Semantic NLP",
       title: "Intelligent Resume Parsing & Candidate Ranking",
       summary: "Document extraction and semantic similarity system that parses resumes and ranks candidate fit against job descriptions.",
@@ -54,42 +59,10 @@ const PORTFOLIO_CONFIG = {
       demoUrl: ""
     },
     {
-      id: "object-detection",
-      featured: true,
-      category: "Computer Vision · Deep Learning",
-      title: "Computer Vision Object Detection",
-      summary: "Deep learning inference pipeline for localizing and classifying objects inside image frames with structured bounding-box output.",
-      problem: "Identifying and localizing multiple objects reliably inside raw image data requires automated spatial feature extraction and confidence filtering.",
-      solution: "Implemented an image preprocessing and deep learning object detection workflow that runs model inference and visualizes predicted class bounding boxes.",
-      contribution: "Prepared image preprocessing routines, configured model inference execution, and integrated bounding-box visualization for detected objects.",
-      technologies: ["Python", "Deep Learning", "OpenCV", "NumPy"],
-      concepts: ["Convolutional Networks", "Bounding Box Regression", "Intersection over Union (IoU)", "Model Inference"],
-      metrics: "", // Add verified evaluation metrics here (e.g., mAP@0.5) when available
-      image: "assets/images/project-cv.svg",
-      imageAlt: "Computer vision frame with bounding boxes, IoU overlap guide, and a 3x3 convolution kernel diagram",
-      githubUrl: "",
-      demoUrl: ""
-    },
-    {
-      id: "house-price-prediction",
-      featured: false,
-      category: "Data Science · Regression",
-      title: "House Price Prediction",
-      summary: "End-to-end exploratory data analysis, feature engineering, and regression modelling workflow for property valuation.",
-      problem: "Property prices depend on interacting numerical and categorical features with skewness, missing values, and non-linear relationships.",
-      solution: "Performed structured EDA, cleaned and engineered predictive features, trained regression models with Scikit-learn, and evaluated residual behavior.",
-      contribution: "Executed the complete data exploration, preprocessing, feature engineering, model training, and evaluation pipeline.",
-      technologies: ["Python", "Scikit-learn", "Pandas", "NumPy"],
-      concepts: ["Linear & Regularized Regression", "Feature Scaling", "Residual Analysis", "Cross-Validation"],
-      metrics: "", // Add verified evaluation metrics here (e.g., RMSE, R²) when available
-      image: "assets/images/project-house-price.svg",
-      imageAlt: "Regression scatter plot with fitted trend line, confidence band, and vertical residual segments",
-      githubUrl: "",
-      demoUrl: ""
-    },
-    {
       id: "semantic-search",
-      featured: false,
+      scope: "professional",
+      company: "Datamate Infosolution",
+      period: "Nov 2024 – Sep 2025",
       category: "Information Retrieval · NLP",
       title: "Semantic Search System",
       summary: "Embedding-based retrieval engine enabling meaning-aware search across text collections beyond exact keyword overlap.",
@@ -98,11 +71,85 @@ const PORTFOLIO_CONFIG = {
       contribution: "Built text chunking, embedding indexing, similarity computation, and top-k retrieval workflow.",
       technologies: ["Python", "NLP", "Embeddings", "NumPy", "REST APIs"],
       concepts: ["Representation Learning", "Inner Product & Cosine Similarity", "k-NN Retrieval", "Vector Spaces"],
-      metrics: "", // Add verified retrieval metrics here (e.g., Recall@k, MRR) when available
+      metrics: "", // Add verified retrieval metrics here when available
       image: "assets/images/project-semantic-search.svg",
       imageAlt: "2D embedding cluster map showing a query vector connected to nearest neighbors alongside top-k similarity bars",
       githubUrl: "",
       demoUrl: ""
+    },
+
+    // ---- Personal & Open-Source Projects ----
+    {
+      id: "object-detection",
+      scope: "personal",
+      company: "",
+      period: "Personal Project",
+      category: "Computer Vision · Deep Learning",
+      title: "Computer Vision Object Detection",
+      summary: "Deep learning inference pipeline for localizing and classifying objects inside image frames with structured bounding-box output.",
+      problem: "Identifying and localizing multiple objects reliably inside raw image data requires automated spatial feature extraction and confidence filtering.",
+      solution: "Implemented an image preprocessing and deep learning object detection workflow that runs model inference and visualizes predicted class bounding boxes.",
+      contribution: "Prepared image preprocessing routines, configured model inference execution, and integrated bounding-box visualization for detected objects.",
+      technologies: ["Python", "Deep Learning", "OpenCV", "NumPy"],
+      concepts: ["Convolutional Networks", "Bounding Box Regression", "Intersection over Union (IoU)", "Model Inference"],
+      metrics: "", // Add verified evaluation metrics here when available
+      image: "assets/images/project-cv.svg",
+      imageAlt: "Computer vision frame with bounding boxes, IoU overlap guide, and a 3x3 convolution kernel diagram",
+      githubUrl: "https://github.com/mubinsyedmuhammed/object-detection",
+      demoUrl: ""
+    },
+    {
+      id: "house-price-prediction",
+      scope: "personal",
+      company: "",
+      period: "Personal Project",
+      category: "Data Science · Regression",
+      title: "House Price Prediction",
+      summary: "End-to-end exploratory data analysis, feature engineering, and regression modelling workflow for property valuation.",
+      problem: "Property prices depend on interacting numerical and categorical features with skewness, missing values, and non-linear relationships.",
+      solution: "Performed structured EDA, cleaned and engineered predictive features, trained regression models with Scikit-learn, and evaluated residual behavior.",
+      contribution: "Executed the complete data exploration, preprocessing, feature engineering, model training, and evaluation pipeline.",
+      technologies: ["Python", "Scikit-learn", "Pandas", "NumPy"],
+      concepts: ["Linear & Regularized Regression", "Feature Scaling", "Residual Analysis", "Cross-Validation"],
+      metrics: "", // Add verified evaluation metrics here when available
+      image: "assets/images/project-house-price.svg",
+      imageAlt: "Regression scatter plot with fitted trend line, confidence band, and vertical residual segments",
+      githubUrl: "https://github.com/mubinsyedmuhammed/House_price_kaggle",
+      demoUrl: ""
+    },
+    {
+      id: "amazon-alexa",
+      scope: "personal",
+      company: "",
+      period: "Personal Project",
+      category: "NLP · Sentiment Analysis",
+      title: "Amazon Alexa Review Analysis",
+      summary: "Natural language processing and classification workflow exploring customer feedback and sentiment patterns for Amazon Alexa reviews.",
+      problem: "Extracting structured insights from unstructured customer product reviews requires cleaning raw text and modelling sentiment reliably.",
+      solution: "Built a Python text preprocessing, exploratory analysis, and supervised classification pipeline to evaluate sentiment signals from review data.",
+      contribution: "Implemented data exploration, text preprocessing, feature representation, and model evaluation published on GitHub.",
+      technologies: ["Python", "NLP", "Scikit-learn", "Pandas"],
+      concepts: ["Text Preprocessing", "Vectorization", "Binary Classification", "Model Evaluation"],
+      metrics: "", // Add verified evaluation metrics here when available
+      image: "assets/images/project-alexa.svg",
+      imageAlt: "NLP review sentiment classification diagram showing waveform tokens mapped to a sigmoid probability curve",
+      githubUrl: "https://github.com/mubinsyedmuhammed/amazon_alexa",
+      demoUrl: ""
+    }
+  ],
+
+  additionalCredentials: [
+    {
+      issuer: "Scaler",
+      title: "Scaler Verified Certificate", // Edit to your exact course/event title
+      description: "Verified online credential hosted on Scaler Moonshot.",
+      url: "https://moonshot.scaler.com/s/sl/DqmDcmQhie"
+    },
+    {
+      issuer: "TestDome",
+      title: "TestDome Verified Assessment", // Edit to your exact assessment subject
+      description: "Verified technical skills certificate hosted on TestDome.",
+      url: "https://www.testdome.com/certificates/e8c3f9e0d8e24f24bed39da9b93aa535"
     }
   ],
 
@@ -122,22 +169,13 @@ const PORTFOLIO_CONFIG = {
       role: "Machine Learning Bootcamp",
       organization: "Brototype",
       orgUrl: "", // Optional organization URL
-      period: "Dates — Editable in script.js",
+      period: "July 2023 - Oct 2024",
       points: [
         "Focused on core machine learning, deep learning, and data science workflows.",
         "Built practical AI projects covering preprocessing, modelling, and evaluation."
       ]
     },
-    {
-      role: "Mathematics Tutor",
-      organization: "Independent Online Practice",
-      orgUrl: "",
-      period: "Ongoing",
-      points: [
-        "Teach 1-on-1 mathematics sessions emphasizing first-principles analytical reasoning.",
-        "Translate abstract mathematical concepts into clear, step-by-step problem-solving strategies."
-      ]
-    }
+    
   ],
 
   education: {
@@ -158,6 +196,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderProjects();
   renderExperience();
   renderEducation();
+  renderAdditionalCredentials();
   renderContact();
   setupResumeLinks();
   setupNavigation();
@@ -264,9 +303,22 @@ function createProjectCard(project, compact = false) {
   const body = document.createElement("div");
   body.className = "project-body";
 
+  const topRow = document.createElement("div");
+  topRow.className = "project-top-row";
+
   const category = document.createElement("p");
   category.className = "project-category";
   category.textContent = project.category;
+
+  const badge = document.createElement("span");
+  badge.className = project.scope === "professional"
+    ? "project-scope-badge project-scope-badge--pro"
+    : "project-scope-badge project-scope-badge--personal";
+  badge.textContent = project.scope === "professional"
+    ? (project.company || "Company")
+    : "Personal";
+
+  topRow.append(category, badge);
 
   const title = document.createElement("h3");
   title.className = "project-title";
@@ -296,7 +348,7 @@ function createProjectCard(project, compact = false) {
       gh.href = project.githubUrl;
       gh.target = "_blank";
       gh.rel = "noopener noreferrer";
-      gh.textContent = "Code";
+      gh.textContent = "GitHub ↗";
       ext.appendChild(gh);
     }
     if (project.demoUrl) {
@@ -310,25 +362,68 @@ function createProjectCard(project, compact = false) {
     footer.appendChild(ext);
   }
 
-  body.append(category, title, summary, createTagList(project.technologies), footer);
+  body.append(topRow, title, summary, createTagList(project.technologies), footer);
   article.append(media, body);
   return article;
 }
 
 function renderProjects() {
-  const featuredContainer = document.getElementById("projects-featured");
-  const secondaryContainer = document.getElementById("projects-secondary");
-  if (!featuredContainer || !secondaryContainer) return;
+  const proContainer = document.getElementById("projects-professional");
+  const personalContainer = document.getElementById("projects-personal");
+  if (!proContainer || !personalContainer) return;
 
-  featuredContainer.innerHTML = "";
-  secondaryContainer.innerHTML = "";
+  proContainer.innerHTML = "";
+  personalContainer.innerHTML = "";
 
   PORTFOLIO_CONFIG.projects.forEach((project) => {
-    if (project.featured) {
-      featuredContainer.appendChild(createProjectCard(project, false));
+    const card = createProjectCard(project, false);
+    if (project.scope === "professional") {
+      proContainer.appendChild(card);
     } else {
-      secondaryContainer.appendChild(createProjectCard(project, true));
+      personalContainer.appendChild(card);
     }
+  });
+}
+
+function renderAdditionalCredentials() {
+  const container = document.getElementById("additional-credentials");
+  if (!container || !Array.isArray(PORTFOLIO_CONFIG.additionalCredentials)) return;
+  container.innerHTML = "";
+
+  PORTFOLIO_CONFIG.additionalCredentials.forEach((cred) => {
+    const card = document.createElement("article");
+    card.className = "ext-cred-card";
+
+    const top = document.createElement("div");
+    top.className = "ext-cred-top";
+
+    const issuer = document.createElement("span");
+    issuer.className = "cred-pill";
+    issuer.textContent = cred.issuer;
+
+    const status = document.createElement("span");
+    status.className = "mono-muted";
+    status.textContent = "Verified Link";
+
+    top.append(issuer, status);
+
+    const title = document.createElement("h4");
+    title.className = "ext-cred-title";
+    title.textContent = cred.title;
+
+    const desc = document.createElement("p");
+    desc.className = "ext-cred-desc";
+    desc.textContent = cred.description;
+
+    const link = document.createElement("a");
+    link.href = cred.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.className = "btn btn-sm btn-outline ext-cred-link";
+    link.textContent = "Verify Credential ↗";
+
+    card.append(top, title, desc, link);
+    container.appendChild(card);
   });
 }
 
@@ -558,6 +653,15 @@ function openProjectModal(project, triggerEl) {
   document.getElementById("modal-image").src = project.image;
   document.getElementById("modal-image").alt = project.imageAlt;
   document.getElementById("modal-category").textContent = project.category;
+  const scopeEl = document.getElementById("modal-scope");
+  if (scopeEl) {
+    scopeEl.className = project.scope === "professional"
+      ? "project-scope-badge project-scope-badge--pro"
+      : "project-scope-badge project-scope-badge--personal";
+    scopeEl.textContent = project.scope === "professional"
+      ? `Company Project · ${project.company}${project.period ? " (" + project.period + ")" : ""}`
+      : "Personal Project · Independent";
+  }
   document.getElementById("modal-title").textContent = project.title;
   document.getElementById("modal-problem").textContent = project.problem;
   document.getElementById("modal-solution").textContent = project.solution;
