@@ -15,7 +15,7 @@ const PORTFOLIO_CONFIG = {
     leetcode: "https://leetcode.com/u/Mubin123",
     // Place your PDF at assets/resume.pdf, then set resumeAvailable to true.
     resumePath: "assets/resume.pdf",
-    resumeAvailable: false
+    resumeAvailable: true
   },
 
   projects: [
