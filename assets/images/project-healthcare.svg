@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Clinical NLP discharge summary generation diagram">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#111B2E"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid1" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E293B" stroke-width="0.8" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg1)"/>
+  <rect width="640" height="360" fill="url(#grid1)"/>
+
+  <!-- Left: Unstructured Clinical Notes -->
+  <g transform="translate(42, 68)">
+    <rect width="152" height="224" rx="10" fill="#141E30" stroke="#253044" stroke-width="1.2"/>
+    <text x="16" y="28" fill="#60A5FA" font-family="monospace" font-size="10" letter-spacing="1.2">INPUT NOTES</text>
+    <line x1="16" y1="40" x2="136" y2="40" stroke="#253044" stroke-width="1"/>
+    <rect x="16" y="56" width="112" height="7" rx="3.5" fill="#334155"/>
+    <rect x="16" y="72" width="96" height="7" rx="3.5" fill="#60A5FA" opacity="0.45"/>
+    <rect x="16" y="88" width="118" height="7" rx="3.5" fill="#334155"/>
+    <rect x="16" y="104" width="76" height="7" rx="3.5" fill="#A78BFA" opacity="0.55"/>
+    <rect x="16" y="128" width="116" height="7" rx="3.5" fill="#334155"/>
+    <rect x="16" y="144" width="88" height="7" rx="3.5" fill="#60A5FA" opacity="0.45"/>
+    <rect x="16" y="160" width="104" height="7" rx="3.5" fill="#334155"/>
+    <rect x="16" y="184" width="64" height="18" rx="4" fill="#1E293B" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="27" y="196" fill="#A6B2C5" font-family="monospace" font-size="8.5">TOKENIZE</text>
+  </g>
+
+  <!-- Connector Arrows Left -> Center -->
+  <g stroke="url(#acc1)" stroke-width="1.4" fill="none" opacity="0.8">
+    <path d="M194 140 C220 140, 224 126, 248 126"/>
+    <path d="M194 180 L248 180"/>
+    <path d="M194 220 C220 220, 224 234, 248 234"/>
+  </g>
+
+  <!-- Center: Attention Matrix -->
+  <g transform="translate(248, 92)">
+    <rect width="144" height="176" rx="10" fill="#101827" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="16" y="25" fill="#A78BFA" font-family="monospace" font-size="9.5" letter-spacing="1.1">NLP · ATTENTION</text>
+    <!-- 5x5 Attention Weight Grid -->
+    <g transform="translate(22, 42)">
+      <rect x="0" y="0" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.85"/>
+      <rect x="20" y="0" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.25"/>
+      <rect x="40" y="0" width="18" height="18" rx="3" fill="#A78BFA" opacity="0.40"/>
+      <rect x="60" y="0" width="18" height="18" rx="3" fill="#1E293B"/>
+      <rect x="80" y="0" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.20"/>
+
+      <rect x="0" y="20" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.22"/>
+      <rect x="20" y="20" width="18" height="18" rx="3" fill="#A78BFA" opacity="0.78"/>
+      <rect x="40" y="20" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.32"/>
+      <rect x="60" y="20" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.58"/>
+      <rect x="80" y="20" width="18" height="18" rx="3" fill="#1E293B"/>
+
+      <rect x="0" y="40" width="18" height="18" rx="3" fill="#1E293B"/>
+      <rect x="20" y="40" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.42"/>
+      <rect x="40" y="40" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.90"/>
+      <rect x="60" y="40" width="18" height="18" rx="3" fill="#A78BFA" opacity="0.36"/>
+      <rect x="80" y="40" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.28"/>
+
+      <rect x="0" y="60" width="18" height="18" rx="3" fill="#A78BFA" opacity="0.35"/>
+      <rect x="20" y="60" width="18" height="18" rx="3" fill="#1E293B"/>
+      <rect x="40" y="60" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.25"/>
+      <rect x="60" y="60" width="18" height="18" rx="3" fill="#A78BFA" opacity="0.82"/>
+      <rect x="80" y="60" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.48"/>
+
+      <rect x="0" y="80" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.18"/>
+      <rect x="20" y="80" width="18" height="18" rx="3" fill="#A78BFA" opacity="0.30"/>
+      <rect x="40" y="80" width="18" height="18" rx="3" fill="#1E293B"/>
+      <rect x="60" y="80" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.46"/>
+      <rect x="80" y="80" width="18" height="18" rx="3" fill="#60A5FA" opacity="0.88"/>
+    </g>
+    <text x="22" y="159" fill="#A6B2C5" font-family="monospace" font-size="8.5">αᵢⱼ = softmax(QKᵀ/√d)</text>
+  </g>
+
+  <!-- Connector Arrows Center -> Right -->
+  <g stroke="url(#acc1)" stroke-width="1.4" fill="none" opacity="0.8">
+    <path d="M392 126 C416 126, 420 140, 446 140"/>
+    <path d="M392 180 L446 180"/>
+    <path d="M392 234 C416 234, 420 220, 446 220"/>
+  </g>
+
+  <!-- Right: Structured Discharge Summary -->
+  <g transform="translate(446, 68)">
+    <rect width="152" height="224" rx="10" fill="#141E30" stroke="#253044" stroke-width="1.2"/>
+    <text x="16" y="28" fill="#A78BFA" font-family="monospace" font-size="10" letter-spacing="1.2">SUMMARY OUT</text>
+    <line x1="16" y1="40" x2="136" y2="40" stroke="#253044" stroke-width="1"/>
+    <!-- Structured cards -->
+    <rect x="16" y="54" width="120" height="36" rx="6" fill="#0F172A" stroke="#60A5FA" stroke-opacity="0.4"/>
+    <text x="24" y="69" fill="#60A5FA" font-family="monospace" font-size="8">DIAGNOSIS</text>
+    <rect x="24" y="76" width="84" height="5" rx="2.5" fill="#CBD5E1" opacity="0.7"/>
+
+    <rect x="16" y="100" width="120" height="36" rx="6" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.4"/>
+    <text x="24" y="115" fill="#A78BFA" font-family="monospace" font-size="8">TREATMENT</text>
+    <rect x="24" y="122" width="96" height="5" rx="2.5" fill="#CBD5E1" opacity="0.7"/>
+
+    <rect x="16" y="146" width="120" height="36" rx="6" fill="#0F172A" stroke="#60A5FA" stroke-opacity="0.4"/>
+    <text x="24" y="161" fill="#60A5FA" font-family="monospace" font-size="8">FOLLOW-UP</text>
+    <rect x="24" y="168" width="72" height="5" rx="2.5" fill="#CBD5E1" opacity="0.7"/>
+
+    <rect x="16" y="192" width="120" height="16" rx="4" fill="#1E293B"/>
+    <circle cx="28" cy="200" r="3" fill="#60A5FA"/>
+    <text x="38" y="203" fill="#A6B2C5" font-family="monospace" font-size="8">JSON / API READY</text>
+  </g>
+</svg>

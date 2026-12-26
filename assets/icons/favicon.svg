@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MS Monogram">
+  <rect width="64" height="64" rx="14" fill="#080D18"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#253044" stroke-width="2"/>
+  <defs>
+    <linearGradient id="msGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <path d="M13 44V20l10.5 14L34 20v24" fill="none" stroke="#F1F5F9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M51 24.5c0-3.2-2.7-4.8-6.4-4.8-3.6 0-6.2 1.8-6.2 4.6 0 2.9 2.4 4.1 6.3 5 4.1.9 6.6 2.3 6.6 5.6 0 3.3-3 5.4-7.2 5.4-3.9 0-6.8-1.9-7.2-5" fill="none" stroke="url(#msGrad)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

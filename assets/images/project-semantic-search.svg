@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Semantic search vector retrieval embedding clusters diagram">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#111B2E"/>
+    </linearGradient>
+    <radialGradient id="halo5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg5)"/>
+
+  <!-- Vector Space Clusters -->
+  <g transform="translate(40, 38)">
+    <text x="12" y="16" fill="#A78BFA" font-family="monospace" font-size="9.5" letter-spacing="1.2">VECTOR RETRIEVAL · k-NN</text>
+
+    <!-- Distant cluster A -->
+    <g fill="#475569" opacity="0.8">
+      <circle cx="96" cy="108" r="4"/>
+      <circle cx="122" cy="92" r="3.5"/>
+      <circle cx="136" cy="122" r="4"/>
+      <circle cx="84" cy="134" r="3.5"/>
+      <circle cx="114" cy="142" r="3"/>
+    </g>
+    <circle cx="110" cy="120" r="46" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Distant cluster B -->
+    <g fill="#475569" opacity="0.8">
+      <circle cx="128" cy="224" r="3.5"/>
+      <circle cx="154" cy="242" r="4"/>
+      <circle cx="112" cy="248" r="3.5"/>
+      <circle cx="144" cy="212" r="3"/>
+    </g>
+    <circle cx="134" cy="232" r="40" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Active Query Neighborhood -->
+    <circle cx="316" cy="158" r="96" fill="url(#halo5)"/>
+    <circle cx="316" cy="158" r="76" fill="none" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+    <!-- Nearest Neighbor Links -->
+    <g stroke="#60A5FA" stroke-width="1.4" opacity="0.7">
+      <line x1="316" y1="158" x2="282" y2="122"/>
+      <line x1="316" y1="158" x2="362" y2="132"/>
+      <line x1="316" y1="158" x2="342" y2="196"/>
+    </g>
+
+    <!-- Neighbors -->
+    <circle cx="282" cy="122" r="6" fill="#60A5FA"/>
+    <circle cx="362" cy="132" r="6" fill="#60A5FA"/>
+    <circle cx="342" cy="196" r="5.5" fill="#60A5FA"/>
+    <circle cx="264" cy="188" r="4" fill="#60A5FA" opacity="0.45"/>
+
+    <!-- Query Vector Point -->
+    <circle cx="316" cy="158" r="8" fill="#A78BFA" stroke="#F1F5F9" stroke-width="2"/>
+    <text x="308" y="143" fill="#F1F5F9" font-family="monospace" font-size="9.5" font-weight="700">q</text>
+
+    <!-- Ranked Results Panel -->
+    <g transform="translate(426, 70)">
+      <rect width="142" height="168" rx="8" fill="#141E30" stroke="#253044" stroke-width="1.2"/>
+      <text x="14" y="24" fill="#60A5FA" font-family="monospace" font-size="8.5" letter-spacing="1">TOP-K RANK</text>
+      <text x="14" y="54" fill="#F1F5F9" font-family="monospace" font-size="8.5">d₁</text>
+      <rect x="34" y="46" width="90" height="8" rx="4" fill="#1E293B"/>
+      <rect x="34" y="46" width="78" height="8" rx="4" fill="#60A5FA"/>
+
+      <text x="14" y="88" fill="#F1F5F9" font-family="monospace" font-size="8.5">d₂</text>
+      <rect x="34" y="80" width="90" height="8" rx="4" fill="#1E293B"/>
+      <rect x="34" y="80" width="64" height="8" rx="4" fill="#60A5FA" opacity="0.82"/>
+
+      <text x="14" y="122" fill="#F1F5F9" font-family="monospace" font-size="8.5">d₃</text>
+      <rect x="34" y="114" width="90" height="8" rx="4" fill="#1E293B"/>
+      <rect x="34" y="114" width="48" height="8" rx="4" fill="#A78BFA" opacity="0.85"/>
+
+      <text x="14" y="152" fill="#A6B2C5" font-family="monospace" font-size="7.5">arg max cos(q, dᵢ)</text>
+    </g>
+  </g>
+</svg>

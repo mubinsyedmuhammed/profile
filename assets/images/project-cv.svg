@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Computer vision object detection grid and bounding box diagram">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#111B2E"/>
+    </linearGradient>
+    <pattern id="grid3" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1E293B" stroke-width="0.9" opacity="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg3)"/>
+  <rect width="640" height="360" fill="url(#grid3)"/>
+
+  <!-- Detection Frame -->
+  <g transform="translate(56, 44)">
+    <rect width="380" height="272" rx="10" fill="#0F172A" stroke="#253044" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#A6B2C5" font-family="monospace" font-size="9" letter-spacing="1.2">FRAME · INFERENCE OVERLAY</text>
+
+    <!-- Stylized geometric object silhouettes -->
+    <rect x="64" y="96" width="98" height="122" rx="8" fill="#1E293B" opacity="0.75"/>
+    <circle cx="113" cy="144" r="24" fill="#334155"/>
+    <rect x="218" y="138" width="110" height="68" rx="6" fill="#1E293B" opacity="0.75"/>
+    <circle cx="246" cy="206" r="11" fill="#334155"/>
+    <circle cx="300" cy="206" r="11" fill="#334155"/>
+
+    <!-- Bounding Box 1 -->
+    <g>
+      <rect x="52" y="84" width="122" height="146" fill="none" stroke="#60A5FA" stroke-width="1.8"/>
+      <rect x="52" y="64" width="84" height="20" rx="2" fill="#60A5FA"/>
+      <text x="60" y="77" fill="#080D18" font-family="monospace" font-size="9" font-weight="700">CLASS A</text>
+      <!-- Corner brackets -->
+      <path d="M52 100V84h16M158 84h16v16M52 214v16h16M158 230h16v-16" fill="none" stroke="#F1F5F9" stroke-width="2"/>
+    </g>
+
+    <!-- Bounding Box 2 + IoU ground truth dashed -->
+    <g>
+      <rect x="206" y="126" width="134" height="96" fill="none" stroke="#A78BFA" stroke-width="1.8"/>
+      <rect x="216" y="132" width="118" height="84" fill="none" stroke="#64748B" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <rect x="206" y="106" width="84" height="20" rx="2" fill="#A78BFA"/>
+      <text x="214" y="119" fill="#080D18" font-family="monospace" font-size="9" font-weight="700">CLASS B</text>
+    </g>
+
+    <text x="16" y="256" fill="#60A5FA" font-family="monospace" font-size="8.5">IoU = Area(Bₚ ∩ B₉) / Area(Bₚ ∪ B₉)</text>
+  </g>
+
+  <!-- Right Panel: Feature Map / Convolution Kernel -->
+  <g transform="translate(466, 68)">
+    <rect width="128" height="224" rx="10" fill="#141E30" stroke="#253044" stroke-width="1.2"/>
+    <text x="14" y="26" fill="#60A5FA" font-family="monospace" font-size="9" letter-spacing="1">CONV 3×3</text>
+    <g transform="translate(22, 46)">
+      <rect x="0" y="0" width="26" height="26" rx="3" fill="#60A5FA" opacity="0.22" stroke="#60A5FA" stroke-opacity="0.45"/>
+      <rect x="28" y="0" width="26" height="26" rx="3" fill="#A78BFA" opacity="0.55" stroke="#A78BFA" stroke-opacity="0.6"/>
+      <rect x="56" y="0" width="26" height="26" rx="3" fill="#60A5FA" opacity="0.18" stroke="#60A5FA" stroke-opacity="0.45"/>
+      <rect x="0" y="28" width="26" height="26" rx="3" fill="#A78BFA" opacity="0.42" stroke="#A78BFA" stroke-opacity="0.5"/>
+      <rect x="28" y="28" width="26" height="26" rx="3" fill="#60A5FA" opacity="0.85" stroke="#F1F5F9" stroke-opacity="0.7"/>
+      <rect x="56" y="28" width="26" height="26" rx="3" fill="#A78BFA" opacity="0.38" stroke="#A78BFA" stroke-opacity="0.5"/>
+      <rect x="0" y="56" width="26" height="26" rx="3" fill="#60A5FA" opacity="0.18" stroke="#60A5FA" stroke-opacity="0.45"/>
+      <rect x="28" y="56" width="26" height="26" rx="3" fill="#A78BFA" opacity="0.50" stroke="#A78BFA" stroke-opacity="0.6"/>
+      <rect x="56" y="56" width="26" height="26" rx="3" fill="#60A5FA" opacity="0.24" stroke="#60A5FA" stroke-opacity="0.45"/>
+    </g>
+    <line x1="18" y1="150" x2="110" y2="150" stroke="#253044" stroke-width="1"/>
+    <text x="18" y="172" fill="#A6B2C5" font-family="monospace" font-size="8.5">FEATURE MAPS</text>
+    <rect x="18" y="182" width="92" height="6" rx="3" fill="#60A5FA" opacity="0.65"/>
+    <rect x="18" y="194" width="68" height="6" rx="3" fill="#A78BFA" opacity="0.65"/>
+    <rect x="18" y="206" width="80" height="6" rx="3" fill="#334155"/>
+  </g>
+</svg>

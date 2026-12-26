@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="House price regression analysis scatter plot and residual lines">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#111B2E"/>
+    </linearGradient>
+    <linearGradient id="band4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="line4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg4)"/>
+
+  <!-- Plot Container -->
+  <g transform="translate(64, 42)">
+    <text x="0" y="10" fill="#60A5FA" font-family="monospace" font-size="9.5" letter-spacing="1.2">REGRESSION · FEATURE SPACE</text>
+    <!-- Horizontal Grid Lines -->
+    <g stroke="#1E293B" stroke-width="1">
+      <line x1="20" y1="54" x2="508" y2="54"/>
+      <line x1="20" y1="104" x2="508" y2="104"/>
+      <line x1="20" y1="154" x2="508" y2="154"/>
+      <line x1="20" y1="204" x2="508" y2="204"/>
+    </g>
+    <!-- Axes -->
+    <line x1="20" y1="254" x2="508" y2="254" stroke="#334155" stroke-width="1.5"/>
+    <line x1="20" y1="254" x2="20" y2="34" stroke="#334155" stroke-width="1.5"/>
+
+    <!-- Confidence Band -->
+    <polygon points="36,216 492,58 492,102 36,246" fill="url(#band4)"/>
+
+    <!-- Regression Line -->
+    <line x1="36" y1="231" x2="492" y2="80" stroke="url(#line4)" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Residuals -->
+    <g stroke="#A78BFA" stroke-width="1" stroke-dasharray="3 2" opacity="0.7">
+      <line x1="88" y1="196" x2="88" y2="214"/>
+      <line x1="168" y1="208" x2="168" y2="187"/>
+      <line x1="254" y1="138" x2="254" y2="159"/>
+      <line x1="336" y1="146" x2="336" y2="132"/>
+      <line x1="418" y1="88" x2="418" y2="104"/>
+      <line x1="466" y1="106" x2="466" y2="89"/>
+    </g>
+
+    <!-- Data Points -->
+    <g fill="#60A5FA">
+      <circle cx="56" cy="222" r="4"/>
+      <circle cx="88" cy="196" r="4.5"/>
+      <circle cx="118" cy="212" r="3.8"/>
+      <circle cx="144" cy="186" r="4"/>
+      <circle cx="168" cy="208" r="4.5"/>
+      <circle cx="196" cy="176" r="4"/>
+      <circle cx="224" cy="168" r="4"/>
+      <circle cx="254" cy="138" r="4.5"/>
+      <circle cx="284" cy="158" r="3.8"/>
+      <circle cx="310" cy="136" r="4"/>
+      <circle cx="336" cy="146" r="4.5"/>
+      <circle cx="364" cy="118" r="4"/>
+      <circle cx="392" cy="126" r="3.8"/>
+      <circle cx="418" cy="88" r="4.5"/>
+      <circle cx="446" cy="96" r="4"/>
+      <circle cx="466" cy="106" r="4.5"/>
+      <circle cx="484" cy="74" r="4"/>
+    </g>
+
+    <text x="348" y="278" fill="#A6B2C5" font-family="monospace" font-size="9.5">ŷ = β₀ + β₁x₁ + ... + βₙxₙ + ε</text>
+    <text x="20" y="278" fill="#64748B" font-family="monospace" font-size="9">ILLUSTRATIVE FIT &amp; RESIDUALS</text>
+  </g>
+</svg>
